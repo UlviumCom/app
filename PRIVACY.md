@@ -32,6 +32,6 @@ The app never uploads this database. Delete the folder and the local history is 
 
 ## What this page cannot prove
 
-This repository shows what the client does. It cannot show what happens on our servers after a request arrives. Our policy is that prompts, code and replies are not stored, and that we keep anonymous usage records (tokens and cost per request) so billing and limits work. That is a promise, not something you can verify from this code. See [ulvium.com/transparency](https://ulvium.com/transparency).
+This repository shows what the client does. It cannot show what happens on our servers after a request arrives. There, a zero-log policy applies: prompts, code and replies are never logged, stored or used for training. We keep only anonymous usage records (tokens and cost per request) so billing and limits work. That is a promise, not something you can verify from this code. See [ulvium.com/transparency](https://ulvium.com/transparency).
 
 If you find the client sending something this page does not list, email hello@ulvium.com and we will fix the code or this page.
